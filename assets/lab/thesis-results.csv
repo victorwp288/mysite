@@ -1,0 +1,14 @@
+panel,opponent,games_per_condition,wins_agent_alone,thesis_table
+fixed,Random legal moves,512,512,12
+fixed,NoLeague baseline,512,322,12
+fixed,Public heuristic,512,399,12
+fixed,Aggressive heuristic,512,365,12
+fixed,Control heuristic,512,382,12
+learned,League policy 1,512,328,13
+learned,League policy 2,512,299,13
+learned,Checkpoint u25,512,289,13
+learned,Best response u25,512,289,13
+learned,Imported main,512,274,13
+learned,League policy 3,512,274,13
+learned,League policy 4,512,291,13
+learned,League policy 5,512,273,13

@@ -3,21 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Weiss Schwarz Reinforcement Learning | Victor W. Petersen</title>
-    <meta name="description" content="How Victor Wejergang Petersen built a Rust simulator and evaluated a reinforcement learning agent in 512 fixed-deck games per opponent." />
+    <title>Weiss Schwarz AI in Rust | Victor Wejergang Petersen</title>
+    <meta name="description" content="How Victor Wejergang Petersen built a Rust simulator and trained AI players for Weiß Schwarz. Explore results against 13 opponents, code and the Python benchmark." />
     <meta name="author" content="Victor Wejergang Petersen" />
     <meta name="theme-color" content="#f6f7f9" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
     <link rel="canonical" href="https://victorwp.com/weiss-schwarz.html" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://victorwp.com/weiss-schwarz.html" />
-    <meta property="og:title" content="Weiss Schwarz Reinforcement Learning | Victor W. Petersen" />
-    <meta property="og:description" content="How Victor Wejergang Petersen built a Rust simulator and evaluated a reinforcement learning agent in 512 fixed-deck games per opponent." />
+    <meta property="og:title" content="Weiss Schwarz AI in Rust | Victor Wejergang Petersen" />
+    <meta property="og:description" content="How Victor Wejergang Petersen built a Rust simulator and trained AI players for Weiß Schwarz. Explore results against 13 opponents, code and the Python benchmark." />
     <meta property="og:image" content="https://victorwp.com/assets/og-image.png" />
     <meta property="og:image:alt" content="Victor W. Petersen, AI consultant in Copenhagen, above a cobalt wave" />
+    <meta property="og:site_name" content="Victor Wejergang Petersen" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image:alt" content="Victor W. Petersen, AI consultant in Copenhagen, above a cobalt wave" />
+    <link rel="alternate" href="assets/lab/thesis-results.csv" type="text/csv" title="Results by opponent" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Weiss Schwarz Reinforcement Learning | Victor W. Petersen" />
-    <meta name="twitter:description" content="How Victor Wejergang Petersen built a Rust simulator and evaluated a reinforcement learning agent in 512 fixed-deck games per opponent." />
+    <meta name="twitter:title" content="Weiss Schwarz AI in Rust | Victor Wejergang Petersen" />
+    <meta name="twitter:description" content="How Victor Wejergang Petersen built a Rust simulator and trained AI players for Weiß Schwarz. Explore results against 13 opponents, code and the Python benchmark." />
     <meta name="twitter:image" content="https://victorwp.com/assets/og-image.png" />
     <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -29,17 +35,58 @@
         "@graph": [
           {
             "@type": "TechArticle",
-            "headline": "Reinforcement learning in Weiss Schwarz",
+            "headline": "How I trained an AI to play cards",
             "url": "https://victorwp.com/weiss-schwarz.html",
-            "description": "How Victor Wejergang Petersen built a Rust simulator and evaluated a reinforcement learning agent in 512 fixed-deck games per opponent.",
+            "description": "How Victor Wejergang Petersen built a Rust simulator and trained AI players for Weiß Schwarz. Explore results against 13 opponents, code and the Python benchmark.",
             "author": {
               "@id": "https://victorwp.com/#victor"
             },
-            "dateModified": "2026-12-12",
+            "dateModified": "2026-12-28",
             "citation": [
+              {
+                "@type": "Thesis",
+                "name": "Reinforcement Learning under Partial Observability: A Case Study on Weiß Schwarz",
+                "author": [
+                  {
+                    "@type": "Person",
+                    "name": "Jia Hao Liang"
+                  },
+                  {
+                    "@id": "https://victorwp.com/#victor"
+                  },
+                  {
+                    "@type": "Person",
+                    "name": "Yosef Karbavi"
+                  }
+                ],
+                "sourceOrganization": {
+                  "@type": "CollegeOrUniversity",
+                  "name": "Roskilde University"
+                },
+                "dateCreated": "2026-06-01",
+                "inLanguage": "en"
+              },
               "https://github.com/victorwp288/weiss_schwarz_rl/blob/main/docs/concepts/evaluation.md",
               "https://github.com/victorwp288/weiss_schwarz_rl/blob/main/docs/concepts/artifacts.md",
               "https://github.com/victorwp288/weiss-schwarz-simulator/blob/main/docs/performance_benchmarks.md"
+            ],
+            "@id": "https://victorwp.com/weiss-schwarz.html#page",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://victorwp.com/#site"
+            },
+            "name": "Weiss Schwarz AI in Rust | Victor Wejergang Petersen",
+            "about": [
+              "Weiss Schwarz",
+              "Reinforcement learning",
+              "AI agent evaluation"
+            ],
+            "mainEntityOfPage": "https://victorwp.com/weiss-schwarz.html",
+            "keywords": "reinforcement learning, game simulation, AI agents, Rust, Python",
+            "hasPart": [
+              {
+                "@id": "https://victorwp.com/weiss-schwarz.html#results"
+              }
             ]
           },
           {
@@ -68,11 +115,16 @@
               }
             ],
             "knowsAbout": [
+              "AI agents",
+              "Agent evaluation",
+              "Multi-agent orchestration",
               "Software engineering",
-              "Applied artificial intelligence",
               "Reinforcement learning",
-              "Full-stack development",
-              "Data systems"
+              "Rust",
+              "Python",
+              "Local language models",
+              "Microsoft Azure",
+              "Computer vision"
             ],
             "hasCredential": [
               {
@@ -104,14 +156,82 @@
               }
             ],
             "@id": "https://victorwp.com/#victor",
-            "alternateName": "Victor W. Petersen",
+            "alternateName": [
+              "Victor W. Petersen",
+              "Victor Petersen"
+            ],
             "worksFor": {
               "@type": "Organization",
               "name": "Landsbyggefonden"
             },
             "workLocation": {
               "@type": "Place",
-              "name": "Copenhagen, Denmark"
+              "name": "Copenhagen, Denmark",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Copenhagen",
+                "addressCountry": "DK"
+              }
+            },
+            "description": "Victor Wejergang Petersen is an AI consultant at Landsbyggefonden and a software engineer in Copenhagen, Denmark. He builds AI agents, designs evaluations and develops simulation software."
+          },
+          {
+            "@id": "https://victorwp.com/#site",
+            "@type": "WebSite",
+            "url": "https://victorwp.com/",
+            "name": "Victor Wejergang Petersen",
+            "alternateName": "Victor W. Petersen",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://victorwp.com/#victor"
+            }
+          },
+          {
+            "@type": "Dataset",
+            "@id": "https://victorwp.com/weiss-schwarz.html#results",
+            "url": "https://victorwp.com/weiss-schwarz.html#experiment",
+            "name": "Weiss Schwarz agent evaluation across 13 opponents",
+            "description": "Wins by opponent in 13 series of 512 games, with each player going first 256 times. Tables 12 and 13 of the 2026 MSc thesis.",
+            "creator": [
+              {
+                "@type": "Person",
+                "name": "Jia Hao Liang"
+              },
+              {
+                "@id": "https://victorwp.com/#victor"
+              },
+              {
+                "@type": "Person",
+                "name": "Yosef Karbavi"
+              }
+            ],
+            "citation": {
+              "@type": "Thesis",
+              "name": "Reinforcement Learning under Partial Observability: A Case Study on Weiß Schwarz",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Jia Hao Liang"
+                },
+                {
+                  "@id": "https://victorwp.com/#victor"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yosef Karbavi"
+                }
+              ],
+              "sourceOrganization": {
+                "@type": "CollegeOrUniversity",
+                "name": "Roskilde University"
+              },
+              "dateCreated": "2026-06-01",
+              "inLanguage": "en"
+            },
+            "distribution": {
+              "@type": "DataDownload",
+              "contentUrl": "https://victorwp.com/assets/lab/thesis-results.csv",
+              "encodingFormat": "text/csv"
             }
           }
         ]
@@ -131,28 +251,56 @@
       <article>
         <header class="intro">
           <div>
-            <p class="mono">MSc thesis &nbsp; / &nbsp; Roskilde University</p>
-            <h1>Reinforcement learning in Weiss&nbsp;Schwarz<span>.</span></h1>
+            <p class="mono">Weiss Schwarz &nbsp; / &nbsp; Reinforcement learning</p>
+            <h1>How I trained an AI to play cards<span>.</span></h1>
             <p class="byline">By <a href="./#about">Victor Wejergang Petersen</a> · 2026</p>
           </div>
           <div class="deck" aria-hidden="true"><div></div><div></div><div></div></div>
         </header>
-        <p class="abstract">My agent won <strong>322 of 512 games</strong> against a trained baseline with a fixed deck. To balance the advantage of going first, I ran each pair of games with the seats reversed.</p>
+        <p class="abstract">We put our AI up against <strong>13 opponents</strong> in the card game Weiß Schwarz. Each series lasted 512 games. <strong>Our AI won all 13 series.</strong></p>
+        <section id="experiment">
+          <div>
+            <p class="mono">Reinforcement learning</p>
+            <h2>When should you attack<span>?</span></h2>
+          </div>
+          <div>
+            <p>Your opponent has three cards left. You’ve seen every move they’ve made, but you can’t see what they’re holding. How do you teach a computer to make a call like that?</p>
+            <p>For our MSc thesis at Roskilde University, I built the game simulator in Rust. I wrote the strategies for the rule-based bots and trained every AI player. To give our agent practice against different styles of play, I had it face earlier versions of itself.</p>
+            <p>I connected the engine to Python so the players could practise in many games at once.</p>
+          </div>
+        </section>
+        <figure class="parallel-games" aria-labelledby="speed-label">
+          <figcaption class="mono" id="speed-label">Simulator benchmark &nbsp; / &nbsp; Rust and Python</figcaption>
+          <h2>128 games at once<span>.</span></h2>
+          <div class="game-grid" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <p class="mono">One pair of cards per game</p>
+          <p class="speed"><strong>840,219</strong> simulator steps per second</p>
+          <p>Each step advances one of the 128 games. The figure measures the simulator alone. Training also takes time to run the model and update its weights.</p>
+        </figure>
         <section>
           <h2>How do you test a strategy when the draw is random<span>?</span></h2>
           <div>
-            <p>Winning a single game of Weiss Schwarz tells you very little. One player may have drawn a strong opening hand, or simply benefited from going first.</p>
+            <p>A good opening hand can make a bad strategy look brilliant. So can getting the first turn.</p>
             <p>I built a deterministic simulator in Rust. Give it the same random seed and sequence of actions and it will replay the game. That let me trace a surprising result back to a specific decision.</p>
-            <p>For each opponent, I used 256 seeds and swapped the players’ seats for the second game of each pair. The pair is the unit of comparison. Counting all 512 games as independent trials would overstate the evidence.</p>
+            <p>We played 512 games against each opponent. For every starting setup we played twice, swapping who went first. That gave each player the first move 256 times.</p>
             <a href="https://github.com/victorwp288/weiss_schwarz_rl/blob/main/docs/concepts/evaluation.md">Read the evaluation protocol<svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </section>
         <section class="seats" id="seat-swap">
           <div>
             <p class="mono">Inside the match log</p>
-            <h2>Same score. Different games<span>.</span></h2>
-            <p>The agent won 161 games from each seat against the NoLeague baseline. But across the 256 pairs, the winner changed <strong>156 times</strong>.</p>
-            <p>The agent won both games in 83 pairs and lost both in 17. The other 156 pairs split evenly between the two seats.</p>
+            <h2>What changed when we swapped seats<span>?</span></h2>
+            <p>Against one trained opponent, our agent won <strong>322 of 512 games</strong>. It won 161 times going first and 161 times going second.</p>
+            <p>That neat split hides a surprise. In 156 of the 256 pairs, a different player won the second game. Try “Changed winner” to see which ones.</p>
             <a href="https://github.com/victorwp288/weiss_schwarz_rl/blob/main/runs/main_champion_hardneg_interp_u10_repair_a015_20260517/eval/targeted_confirm256_b0_b4/matchups/00_main_interp_repair_a015__vs__02_b1_noleague_baseline/episodes.jsonl">Inspect the raw results <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
           <div class="matrix" hidden>
@@ -171,8 +319,8 @@
           </div>
         </section>
         <figure>
-          <figcaption class="mono">01 &nbsp; / &nbsp; Fixed-deck results · 512 games per opponent</figcaption>
-          <table aria-label="Wins by the selected model against five opponents">
+          <figcaption class="mono">13 series won &nbsp; / &nbsp; 512 games per opponent</figcaption>
+          <table aria-label="Wins by the selected model against thirteen opponents">
             <thead><tr><th scope="col">Opponent</th><th scope="col">Wins</th><th scope="col">Win rate</th></tr></thead>
             <tbody>
               <tr><th scope="row">Random legal moves</th><td>512</td><td style="--rate:100%">100%</td></tr>
@@ -180,24 +328,40 @@
               <tr><th scope="row">Public heuristic</th><td>399</td><td style="--rate:77.9%">77.9%</td></tr>
               <tr><th scope="row">Aggressive heuristic</th><td>365</td><td style="--rate:71.3%">71.3%</td></tr>
               <tr><th scope="row">Control heuristic</th><td>382</td><td style="--rate:74.6%">74.6%</td></tr>
+              <tr><th scope="row">League policy 1</th><td>328</td><td style="--rate:64.1%">64.1%</td></tr>
+              <tr><th scope="row">League policy 2</th><td>299</td><td style="--rate:58.4%">58.4%</td></tr>
+              <tr><th scope="row">Checkpoint u25</th><td>289</td><td style="--rate:56.4%">56.4%</td></tr>
+              <tr><th scope="row">Best response u25</th><td>289</td><td style="--rate:56.4%">56.4%</td></tr>
+              <tr><th scope="row">Imported main</th><td>274</td><td style="--rate:53.5%">53.5%</td></tr>
+              <tr><th scope="row">League policy 3</th><td>274</td><td style="--rate:53.5%">53.5%</td></tr>
+              <tr><th scope="row">League policy 4</th><td>291</td><td style="--rate:56.8%">56.8%</td></tr>
+              <tr><th scope="row">League policy 5</th><td>273</td><td style="--rate:53.3%">53.3%</td></tr>
             </tbody>
           </table>
-          <p>Source · <a href="https://github.com/victorwp288/weiss_schwarz_rl/blob/main/docs/concepts/artifacts.md">Targeted confirmation run for the selected checkpoint<svg aria-hidden="true"><use href="#arrow"/></svg></a></p>
+          <p>Thesis tables 12 and 13 · <a href="assets/lab/thesis-results.csv" download>Download the results (CSV)</a> · <a href="https://github.com/victorwp288/weiss_schwarz_rl/blob/main/docs/concepts/artifacts.md">Evaluation files and run details</a></p>
         </figure>
         <section>
-          <h2>Which opponent was hardest<span>?</span></h2>
+          <h2>Who did it play<span>?</span></h2>
           <div>
-            <p>The toughest opponent here was another trained agent, the B1 NoLeague baseline. My selected model won 62.9% of those games. Against three hand-written strategies, its win rate ranged from 71.3% to 77.9%.</p>
-            <p>It won every game against an opponent choosing legal moves at random. Reporting that result alone would hide the gap between random play and a trained opponent. These tests cover one fixed-deck setting. Performance against people or unfamiliar decks remains an open question.</p>
+            <p>Nine opponents learned to play through training. Three followed strategies I wrote, including one that favoured aggressive play and one focused on control. The last picked legal moves at random.</p>
+            <p>We used fixed decks. Our agent won more than half the games in each of the 13 series. The table reports the observed results for those decks.</p>
           </div>
         </section>
         <section>
           <h2>From Rust to Python<span>.</span></h2>
           <div>
             <p>I kept the rules in Rust and exposed them to Python through PyO3. Each decision has a stable set of 527 possible actions. A mask tells the model which ones are legal in the current state.</p>
-            <p>In the May 2026 benchmark, the Python <code>step(mask)</code> call processed <strong>840,219 environment steps per second</strong>. The benchmark runs 128 environments for 2,000 steps after 200 warm-up steps. This measures simulation throughput. Training also requires model inference and weight updates.</p>
+            <p>The May 2026 benchmark called <code>step(mask)</code> from Python across 128 games. After 200 warm-up steps, the test measured 2,000 steps per game and added up the work across all 128.</p>
             <p><a href="https://github.com/victorwp288/weiss-schwarz-simulator#benchmark-snapshot-main">Benchmark results<svg aria-hidden="true"><use href="#arrow"/></svg></a> · <a href="https://github.com/victorwp288/weiss-schwarz-simulator/blob/main/docs/performance_benchmarks.md">Reproduction steps<svg aria-hidden="true"><use href="#arrow"/></svg></a></p>
             <p>I published the simulator as <a href="https://pypi.org/project/weiss-sim/">weiss-sim</a> on PyPI. I also built <a href="https://github.com/victorwp288/weiss-human-play">Shōbu</a>, a React interface that lets a person play a trained agent through a separate <a href="https://github.com/victorwp288/weiss-human-play-api">Python API</a>.</p>
+          </div>
+        </section>
+        <section class="research-credit">
+          <h2>The research<span>.</span></h2>
+          <div>
+            <p><cite>Reinforcement Learning under Partial Observability: A Case Study on Weiß Schwarz</cite></p>
+            <p>Jia Hao Liang, Victor Wejergang Petersen and Yosef Karbavi. MSc in Computer Science, Roskilde University, June 2026. Grade 12, the highest on the Danish scale.</p>
+            <p><a href="https://github.com/victorwp288/weiss_schwarz_rl">Training and evaluation code</a> · <a href="https://pypi.org/project/weiss-sim/">Rust simulator on PyPI</a></p>
           </div>
         </section>
       </article>

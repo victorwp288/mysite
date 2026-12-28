@@ -20,7 +20,9 @@ wins = [outcomes[i::2].count("W") for i in range(2)]
 assert wins == [161, 161]
 for filename in ("index.html", "weiss-schwarz.html", "cv.html", "resume.txt", "resume.json"):
     content = (root / filename).read_text()
-    assert str(sum(wins)) in content and str(len(outcomes)) in content, filename
+    assert str(len(outcomes)) in content and "840,219" in content and "trained" in content, filename
+    if filename == "weiss-schwarz.html":
+        assert f"{sum(wins)} of {len(outcomes)} games" in content, filename
     assert "victorwpetersen@gmail.com" in content, filename
 
 with ZipFile(lab / "research-brief.pptx") as deck:

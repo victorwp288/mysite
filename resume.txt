@@ -9,44 +9,45 @@ GitHub: https://github.com/victorwp288
 
 PROFILE
 
-I build AI tools for three Danish housing organisations at Landsbyggefonden.
-I published weiss-sim, a Rust simulator with a Python API, for my MSc
-research in reinforcement learning.
+I build and evaluate AI agents for three Danish housing organisations. I
+work directly with the people who use them and turn their day-to-day tasks
+into repeatable tests.
 
 CORE SKILLS
 
-AI adoption: staff training, internal tools, plugins and reusable AI skills.
+Applied AI
+AI agents, multi-agent orchestration, task-based evaluation, Claude, Codex,
+Ollama, PyTorch, reinforcement learning.
 
-Applied AI and evaluation:
-Python, PyTorch, Stable-Baselines3, reinforcement learning, model training,
-experiment design, reproducible evaluation, replay, and debugging.
+Full-stack development
+TypeScript, React, React Native, Node.js, SQL, PostgreSQL, PostGIS,
+Supabase, REST APIs.
 
-Full-stack product delivery:
-TypeScript, JavaScript, React, Next.js, React Native, Node.js, REST APIs,
-authentication, data modeling, deployment, and handover.
+Software engineering
+Python, Rust, C++, PyO3, simulation, automated tests, GitHub Actions,
+Docker.
 
-Data and platforms:
-SQL, PostgreSQL, PostGIS, Supabase, Firebase, DynamoDB, and AWS Lambda.
+Cloud platforms
+Microsoft Azure, Microsoft Foundry, Azure DevOps, AWS Lambda, DynamoDB.
 
-Engineering quality:
-Git, GitHub Actions, Docker, testing, validation, logging, stable interfaces,
-security-aware development, and project-level Rust.
+AI adoption
+User interviews, AI clinics, workshops, Microsoft 365 Copilot.
 
 EXPERIENCE
 
 AI Consultant — Landsbyggefonden
 Aug 2026–Present | Copenhagen, Denmark
-- Build agents and plugins in a three-person AI team at Boligselskabernes
-  Hus. Co-develop a web app for job evaluation.
-- Tested Microsoft 365 Copilot on a Word document and produced eight
-  editable slides that preserved the tables and caveats.
-- Teach workflow automation at our twice-weekly AI Klinik and in one-hour
-  sessions.
+- Built a job evaluation tool that HR tested and a PowerPoint agent for
+  turning documents into editable slides.
+- Use Claude and Codex to implement and review changes. Test each release
+  against previous tasks and gather user feedback.
+- Co-host twice-weekly AI clinics and run hands-on workshops for colleagues.
 
 Freelance Full-Stack Developer — Gioia Beauty
-Mar 2024 | Piacenza, Italy
-- Delivered a booking system with a Firebase backend and a private dashboard
-  for salon appointments, services and availability.
+Delivered Mar 2024 | Piacenza, Italy
+- Built a booking system for a salon near Piacenza. Clients book online and
+  staff manage appointments. The system runs on Supabase. I provide
+  occasional maintenance.
 
 Software Developer Intern — Klimakampen
 Aug–Oct 2023 | Copenhagen, Denmark
@@ -78,54 +79,24 @@ Completed January 2022
 
 SELECTED PROJECTS
 
-Reinforcement Learning in Weiss Schwarz
-https://victorwp.com/weiss-schwarz.html
-https://github.com/victorwp288/weiss_schwarz_rl
-- Compared policies using 256 paired seeds and reversed seats. The selected
-  agent won 322 of 512 games against B1 NoLeague. MSc thesis graded 12/A.
-
 Weiss Schwarz Simulator
-https://github.com/victorwp288/weiss-schwarz-simulator
-- Published weiss-sim on PyPI. The deterministic Rust engine reached 840,219
-  environment steps per second in the May 2026 batched Python benchmark.
+https://victorwp.com/weiss-schwarz.html
+I built a Rust simulator and trained the AI players. Our agent won a
+512-game series against each of 13 opponents. The engine reached 840,219
+steps per second in a separate Python benchmark.
 
-Atlas World Packages
-https://github.com/victorwp288/atlas-world-packages
-- Published map packages for Copenhagen and Malmö for the Atlas iPhone app.
-  Each release pins a Git commit so the app can check the manifest, file sizes
-  and hashes before switching maps.
+Relay
+https://victorwp.com/#relay
+I simulated check-ins between two homes during power cuts. The prototype
+tracks device receipts and human replies separately. Hardware testing is
+pending.
 
-Shōbu
-https://github.com/victorwp288/weiss-human-play
-- Built a browser interface for playing Weiss Schwarz against a trained agent.
-  A separate Python API keeps each game’s state and runs the simulator and
-  model in a container.
-
-Retro Pixel Super Resolution
-https://github.com/victorwp288/sr_retro
-- Built a training pipeline for enlarging pixel art by 2× and 4×. It samples
-  detailed edges more often and measures how closely the enlarged outlines
-  match the originals.
-
-DDS Secure Chat
-https://github.com/victorwp288/DDS_Secure_chat_web
-- Built a real-time chat prototype with authentication, key exchange and
-  device registration. Documented security assumptions and areas requiring
-  further verification.
-
-Pokémon Showdown RL Agent
-https://github.com/victorwp288/poke_rl_doubles
-- PPO-based Gen 9 Doubles agent with structured experiments, training tools,
-  and evaluation scripts.
-
-FuelScout Italia
-- Map-first React Native MVP using official Italian fuel-price data,
-  Supabase/PostGIS nearby search, price history, and scheduled ingestion.
+Skriveværksted
+https://victorwp.com/#writing
+I built a local writing tool and a set of 18 test passages to review whether
+edits preserve facts and credit in Danish, English and Japanese.
 
 ADDITIONAL
 
 PADI Divemaster
 Languages: Danish (native), English (full professional proficiency)
-Exchange semester in Eindhoven, Netherlands
-
-This public résumé intentionally omits phone number and street address.

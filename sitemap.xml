@@ -2,14 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://victorwp.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://victorwp.com/cv.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://victorwp.com/weiss-schwarz.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://victorwp.com/agent-evaluation.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

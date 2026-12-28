@@ -6,11 +6,6 @@
     return;
   }
 
-  const clock = document.querySelector("time");
-  const denmark = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Copenhagen", timeStyle: "medium" });
-  const updateClock = () => { clock.textContent = denmark.format(new Date()) };
-  updateClock();
-  setInterval(updateClock, 1000);
   document.querySelector("[data-year]").textContent = new Date().getFullYear();
 
   const menu = document.querySelector(".menu");
@@ -35,7 +30,7 @@
   });
 
   const copy = document.querySelector(".copy");
-  const status = document.querySelector('[role="status"]');
+  const status = document.querySelector('.contact-links [role="status"]');
   const email = document.querySelector(".contact-links a");
   if (navigator.clipboard?.writeText) {
     copy.hidden = false;

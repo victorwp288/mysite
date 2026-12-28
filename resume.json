@@ -5,10 +5,11 @@
     "label": "AI Consultant & Software Engineer",
     "email": "victorwpetersen@gmail.com",
     "url": "https://victorwp.com",
-    "summary": "I build AI tools for three Danish housing organisations at Landsbyggefonden. I published weiss-sim, a Rust simulator with a Python API, for my MSc research in reinforcement learning.",
+    "summary": "I build and evaluate AI agents for three Danish housing organisations. I work directly with the people who use them and turn their day-to-day tasks into repeatable tests.",
     "location": {
       "countryCode": "DK",
-      "country": "Denmark"
+      "country": "Denmark",
+      "city": "Copenhagen"
     },
     "profiles": [
       {
@@ -29,23 +30,22 @@
       "position": "AI Consultant",
       "location": "Copenhagen, Denmark",
       "startDate": "2026-08-25",
-      "summary": "Full-time role supporting internal AI adoption.",
+      "summary": "Applied AI development, evaluation and staff training for three Danish housing organisations.",
       "highlights": [
-        "Build agents and plugins in a three-person AI team at Boligselskabernes Hus. Co-develop a web app for job evaluation.",
-        "Tested Microsoft 365 Copilot on a Word document and produced eight editable slides that preserved the tables and caveats.",
-        "Teach workflow automation at our twice-weekly AI Klinik and in one-hour sessions."
+        "Built a job evaluation tool that HR tested and a PowerPoint agent for turning documents into editable slides.",
+        "Use Claude and Codex to implement and review changes. Test each release against previous tasks and gather user feedback.",
+        "Co-host twice-weekly AI clinics and run hands-on workshops for colleagues."
       ]
     },
     {
       "name": "Gioia Beauty",
       "position": "Freelance Full-Stack Developer",
       "url": "https://www.gioiabeauty.net",
-      "startDate": "2024-03",
-      "summary": "Client project for an Italian beauty salon.",
+      "summary": "Delivered in March 2024. Occasional maintenance since handover.",
       "highlights": [
-        "Delivered a booking system with a Firebase backend and a private dashboard for salon appointments, services and availability."
+        "Built a booking system for a salon near Piacenza. Clients book online and staff manage appointments. The system runs on Supabase. I provide occasional maintenance."
       ],
-      "endDate": "2024-03"
+      "location": "Piacenza, Italy"
     },
     {
       "name": "Klimakampen",
@@ -117,64 +117,62 @@
   ],
   "skills": [
     {
-      "name": "AI adoption",
+      "name": "Applied AI",
       "keywords": [
-        "Staff training",
-        "Internal tools",
-        "Plugins",
-        "AI skills",
-        "Microsoft 365",
-        "Microsoft Copilot"
-      ]
-    },
-    {
-      "name": "Applied AI and evaluation",
-      "keywords": [
-        "Python",
+        "AI agents",
+        "multi-agent orchestration",
+        "task-based evaluation",
+        "Claude",
+        "Codex",
+        "Ollama",
         "PyTorch",
-        "Stable-Baselines3",
-        "reinforcement learning",
-        "experiment design",
-        "reproducible evaluation",
-        "debugging"
+        "reinforcement learning"
       ]
     },
     {
-      "name": "Full-stack product delivery",
+      "name": "Full-stack development",
       "keywords": [
         "TypeScript",
-        "JavaScript",
         "React",
-        "Next.js",
         "React Native",
         "Node.js",
-        "REST APIs",
-        "authentication"
-      ]
-    },
-    {
-      "name": "Data and platforms",
-      "keywords": [
         "SQL",
         "PostgreSQL",
         "PostGIS",
         "Supabase",
-        "Firebase",
-        "DynamoDB",
-        "AWS Lambda"
+        "REST APIs"
       ]
     },
     {
-      "name": "Engineering quality",
+      "name": "Software engineering",
       "keywords": [
-        "Git",
+        "Python",
+        "Rust",
+        "C++",
+        "PyO3",
+        "simulation",
+        "automated tests",
         "GitHub Actions",
-        "Docker",
-        "testing",
-        "validation",
-        "logging",
-        "stable interfaces",
-        "project-level Rust"
+        "Docker"
+      ]
+    },
+    {
+      "name": "Cloud platforms",
+      "keywords": [
+        "Microsoft Azure",
+        "Microsoft Foundry",
+        "Azure DevOps",
+        "AWS Lambda",
+        "DynamoDB"
+      ]
+    },
+    {
+      "name": "AI adoption",
+      "keywords": [
+        "User interviews",
+        "AI clinics",
+        "workshops",
+        "Microsoft 365 Copilot"
       ]
     }
   ],
@@ -190,91 +188,44 @@
   ],
   "projects": [
     {
-      "name": "Reinforcement Learning in Weiss Schwarz",
-      "description": "Compared policies using 256 paired seeds and reversed seats. The selected agent won 322 of 512 games against B1 NoLeague. MSc thesis graded 12/A.",
-      "url": "https://github.com/victorwp288/weiss_schwarz_rl",
-      "keywords": [
-        "Python",
-        "PyTorch",
-        "Stable-Baselines3",
-        "reinforcement learning"
-      ]
-    },
-    {
       "name": "Weiss Schwarz Simulator",
-      "description": "Published weiss-sim on PyPI. The deterministic Rust engine reached 840,219 environment steps per second in the May 2026 batched Python benchmark.",
-      "url": "https://github.com/victorwp288/weiss-schwarz-simulator",
+      "description": "I built a Rust simulator and trained the AI players. Our agent won a 512-game series against each of 13 opponents. The engine reached 840,219 steps per second in a separate Python benchmark.",
+      "url": "https://victorwp.com/weiss-schwarz.html",
       "keywords": [
         "Rust",
-        "PyO3",
-        "Python",
-        "deterministic simulation"
-      ]
-    },
-    {
-      "name": "Atlas World Packages",
-      "url": "https://github.com/victorwp288/atlas-world-packages",
-      "description": "Published map packages for Copenhagen and Malmö for the Atlas iPhone app. Each release pins a Git commit so the app can check the manifest, file sizes and hashes before switching maps.",
-      "keywords": [
-        "OpenStreetMap",
-        "SHA-256"
-      ]
-    },
-    {
-      "name": "Shōbu",
-      "url": "https://github.com/victorwp288/weiss-human-play",
-      "description": "Built a browser interface for playing Weiss Schwarz against a trained agent. A separate Python API keeps each game’s state and runs the simulator and model in a container.",
-      "keywords": [
-        "React",
-        "TypeScript",
-        "Python"
-      ]
-    },
-    {
-      "name": "Retro Pixel Super Resolution",
-      "url": "https://github.com/victorwp288/sr_retro",
-      "description": "Built a training pipeline for enlarging pixel art by 2× and 4×. It samples detailed edges more often and measures how closely the enlarged outlines match the originals.",
-      "keywords": [
-        "Python",
-        "PyTorch"
-      ]
-    },
-    {
-      "name": "DDS Secure Chat",
-      "description": "Built a real-time chat prototype with authentication, key exchange and device registration. Documented security assumptions and areas requiring further verification.",
-      "url": "https://github.com/victorwp288/DDS_Secure_chat_web",
-      "keywords": [
-        "React",
-        "Supabase",
-        "Signal Protocol",
-        "end-to-end encryption"
-      ]
-    },
-    {
-      "name": "Pokémon Showdown RL Agent",
-      "description": "PPO-based Gen 9 Doubles agent with structured experiments, training tools, and evaluation scripts.",
-      "url": "https://github.com/victorwp288/poke_rl_doubles",
-      "keywords": [
         "Python",
         "PyTorch",
-        "PPO",
-        "reinforcement learning"
+        "reinforcement learning",
+        "self-play",
+        "PyO3"
       ]
     },
     {
-      "name": "FuelScout Italia",
-      "description": "Map-first React Native MVP using official Italian fuel-price data, Supabase/PostGIS nearby search, price history, and scheduled ingestion.",
+      "name": "Relay",
+      "description": "I simulated check-ins between two homes during power cuts. The prototype tracks device receipts and human replies separately. Hardware testing is pending.",
+      "url": "https://victorwp.com/#relay",
       "keywords": [
-        "React Native",
-        "Supabase",
-        "PostGIS",
-        "data ingestion"
+        "C++",
+        "Python",
+        "simulation",
+        "offline messaging"
+      ]
+    },
+    {
+      "name": "Skriveværksted",
+      "description": "I built a local writing tool and a set of 18 test passages to review whether edits preserve facts and credit in Danish, English and Japanese.",
+      "url": "https://victorwp.com/#writing",
+      "keywords": [
+        "Python",
+        "Ollama",
+        "model evaluation",
+        "local language models"
       ]
     }
   ],
   "meta": {
     "canonical": "https://victorwp.com/resume.json",
-    "version": "2.0.0",
-    "lastModified": "2026-12-12"
+    "version": "3.0.0",
+    "lastModified": "2026-12-28"
   }
 }

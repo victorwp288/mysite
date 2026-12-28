@@ -21,110 +21,75 @@
     slides.forEach((slide, i) => { slide.hidden = i !== index });
   });
 
-  // Preserve the published four-panel evaluation strips. CSS frames panels 2 and 4.
-  const pixels = find(".pixels");
-  const divider = find(".split input");
-  function compare() {
-    pixels.style.setProperty("--split", divider.value + "%");
-    divider.setAttribute("aria-valuetext", divider.value + "% nearest neighbour, " + (100-divider.value) + "% model");
-  }
-  divider.oninput = compare;
-  compare();
-  divider.hidden = find(".divider").hidden = find(".drag-hint").hidden = false;
-  find(".plain-hint").hidden = true;
-  switcher(pixels, 4, index => {
-    pixels.querySelectorAll("img").forEach(img => { img.src = "assets/lab/pixel-" + index + ".png" });
-    divider.value = 50;
-    compare();
-  });
-
-  function setupMap() {
-    const view = find(".viewport");
-    const img = new Image(1500, 1000);
-    img.alt = "Copenhagen streets and landmarks from the Atlas package";
-    img.draggable = false;
-    img.src = "assets/lab/copenhagen.svg";
-    view.append(img);
-    const [plus, minus, reset] = document.querySelectorAll(".zoom button");
-    let zoom = 1, x = 0, y = 0, drag;
-    const clamp = (n, limit) => Math.min(limit, Math.max(-limit, n));
-    function paint() {
-      x = clamp(x, view.clientWidth * (zoom - 1) / 2);
-      y = clamp(y, view.clientHeight * (zoom - 1) / 2);
-      img.style.transform = 'translate(' + x + 'px,' + y + 'px) scale(' + zoom + ')';
-      view.style.touchAction = zoom > 1 ? "none" : "pan-y";
-      view.style.cursor = zoom > 1 ? "grab" : "zoom-in";
-      plus.disabled = zoom >= 4;
-      minus.disabled = reset.disabled = zoom <= 1;
-    }
-    function scale(factor, offsetX = 0, offsetY = 0) {
-      const next = Math.max(1, Math.min(4, zoom * factor));
-      x = offsetX + (x - offsetX) * next / zoom;
-      y = offsetY + (y - offsetY) * next / zoom;
-      zoom = next;
-      paint();
-    }
-    const cities = document.querySelectorAll("[data-city]");
-    cities.forEach(city => {
-      city.onclick = () => {
-        cities.forEach(b => b.setAttribute("aria-pressed", String(b === city)));
-        img.src = "assets/lab/" + city.dataset.city + ".svg";
-        img.alt = city.textContent + " map from the Atlas package";
-        scale(0);
-      };
+  // Illustrative interactions. Neither demo contacts a device or a model.
+  function setupRelay() {
+    const root = find(".night");
+    const steps = [
+      ["Both phones are offline. Can A reach B?", "Send check-in"],
+      ["B’s device stored the message. Nobody has replied yet.", "Cut power"],
+      ["Both devices restarted. The question is still there.", "Reply from B"],
+      ["A received the reply from B. A person pressed the button.", "Start over"]
+    ];
+    let i = 0;
+    const action = find("button", root);
+    action.hidden = false;
+    action.addEventListener("click", () => {
+      i = (i + 1) % steps.length;
+      root.dataset.step = i;
+      find(".meter", root).textContent = number(i + 1) + " / 04";
+      find(".demo-copy", root).textContent = steps[i][0];
+      action.textContent = steps[i][1];
     });
-    plus.onclick = () => scale(2);
-    minus.onclick = () => scale(.5);
-    reset.onclick = () => scale(0);
-    view.onpointerdown = e => {
-      if (!e.isPrimary || e.button !== 0) return;
-      view.setPointerCapture(e.pointerId);
-      drag = { startX:e.clientX, startY:e.clientY, x, y };
-    };
-    view.onpointermove = e => {
-      if (!drag || !e.isPrimary) return;
-      x = drag.x + e.clientX - drag.startX;
-      y = drag.y + e.clientY - drag.startY;
-      paint();
-    };
-    view.onpointerup = e => {
-      if (!drag || !e.isPrimary) return;
-      if (Math.hypot(e.clientX - drag.startX, e.clientY - drag.startY) < 5) {
-        const rect = view.getBoundingClientRect();
-        scale(zoom === 4 ? 0 : 2, e.clientX-rect.x-rect.width/2, e.clientY-rect.y-rect.height/2);
-      }
-      drag = null;
-    };
-    view.onlostpointercapture = () => { drag = null };
-    view.tabIndex = 0;
-    view.setAttribute("role", "group");
-    view.setAttribute("aria-label", "Atlas map. Enter to zoom, arrow keys to pan and Escape to reset.");
-    view.onkeydown = e => {
-      const operations = {
-        Enter: () => scale(zoom === 4 ? 0 : 2), Escape: () => scale(0),
-        ArrowUp: () => y+=45, ArrowDown: () => y-=45, ArrowLeft: () => x+=45, ArrowRight: () => x-=45
-      };
-      if (Object.hasOwn(operations, e.key)) {
-        e.preventDefault();
-        operations[e.key]();
-        paint();
-      }
-    };
-    window.addEventListener("resize", paint);
-    find(".cities").hidden = find(".zoom").hidden = false;
-    paint();
   }
-  // Native lazy loading may still fetch this vector map on the first screen.
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      observer.disconnect();
-      setupMap();
-    }, { rootMargin: "720px" });
-    observer.observe(find(".map"));
-  } else {
-    setupMap();
+
+  function setupWriting() {
+    const root = find(".paper-demo");
+    const examples = [
+      {
+        lang: "EN", original: "We tested a prototype with 12 readers.",
+        before: ["We ", "launched", " a prototype with ", "120", " readers."],
+        after: ["", "12 readers", " ", "tested", " our prototype."],
+        issue: "The claim and the number changed.", fix: "Same facts. A different sentence."
+      },
+      {
+        lang: "DA", original: "Vi ved endnu ikke, om det sparer tid.",
+        before: ["Det ", "sparer", " os ", "tid", "."],
+        after: ["Sparer vi tid? ", "Det ved vi", " ", "ikke endnu", "."],
+        issue: "A question became a promise.", fix: "The uncertainty is back."
+      },
+      {
+        lang: "EN", original: "I built the search feature for our app.",
+        before: ["I ", "built", " the ", "entire app", "."],
+        after: ["I ", "built", " the app’s ", "search feature", "."],
+        issue: "A single feature became the whole app.", fix: "The credit matches the work."
+      }
+    ];
+    const action = find("button", root);
+    const sentence = find(".editor-sentence", root);
+    const original = find(".editor-source", root);
+    let i = 0, restored = false;
+    action.hidden = false;
+    action.addEventListener("click", () => {
+      if (restored) i = (i + 1) % examples.length;
+      restored = !restored;
+      const ex = examples[i];
+      root.dataset.review = restored ? "1" : "0";
+      find(".meter", root).textContent = ex.lang + " / " + number(i+1);
+      original.lang = sentence.lang = ex.lang.toLowerCase();
+      original.textContent = ex.original;
+      sentence.replaceChildren(...(restored ? ex.after : ex.before).map((part,k) => {
+        if (k % 2 === 0) return document.createTextNode(part);
+        const mark = document.createElement("span");
+        mark.className = "ink-edit";
+        mark.textContent = part;
+        return mark;
+      }));
+      find(".demo-copy", root).textContent = restored ? ex.fix : ex.issue;
+      action.textContent = restored ? "Next example" : "Restore facts";
+    });
   }
+  setupRelay();
+  setupWriting();
 
   async function setupReplay() {
     const replay = find(".replay");
