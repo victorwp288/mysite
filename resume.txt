@@ -1,22 +1,21 @@
 VICTOR WEJERGANG PETERSEN
-Software Engineer — Applied AI and Full-Stack Systems
-Denmark
+AI Consultant & Software Engineer
+Copenhagen, Denmark
 
-Email: victorwp@protonmail.com
+Email: victorwpetersen@gmail.com
 Portfolio: https://victorwp.com
 LinkedIn: https://www.linkedin.com/in/vwp/
 GitHub: https://github.com/victorwp288
 
 PROFILE
 
-Software engineer with an MSc in Computer Science, focused on applied AI,
-reliable data systems, and end-to-end product delivery. My thesis, graded
-12/A, combined reinforcement learning with deterministic simulation,
-reproducible experiments, and evaluation tooling. I bring practical
-experience delivering user-facing systems with Python, TypeScript, React,
-SQL, and cloud backends.
+I build AI tools for three Danish housing organisations at Landsbyggefonden.
+I published weiss-sim, a Rust simulator with a Python API, for my MSc
+research in reinforcement learning.
 
 CORE SKILLS
+
+AI adoption: staff training, internal tools, plugins and reusable AI skills.
 
 Applied AI and evaluation:
 Python, PyTorch, Stable-Baselines3, reinforcement learning, model training,
@@ -35,25 +34,29 @@ security-aware development, and project-level Rust.
 
 EXPERIENCE
 
+AI Consultant — Landsbyggefonden
+Aug 2026–Present | Copenhagen, Denmark
+- Build agents and plugins in a three-person AI team at Boligselskabernes
+  Hus. Co-develop a web app for job evaluation.
+- Tested Microsoft 365 Copilot on a Word document and produced eight
+  editable slides that preserved the tables and caveats.
+- Teach workflow automation at our twice-weekly AI Klinik and in one-hour
+  sessions.
+
 Freelance Full-Stack Developer — Gioia Beauty
-2024 | Client project, Piacenza, Italy
-- Delivered a production booking system from requirements and data model
-  through deployment and handover.
-- Built the Firebase backend and operational admin workflow with
-  authentication, validation, and logging.
+Mar 2024 | Piacenza, Italy
+- Delivered a booking system with a Firebase backend and a private dashboard
+  for salon appointments, services and availability.
 
 Software Developer Intern — Klimakampen
-August 2023 to October 2023 | Copenhagen, Denmark
-- Contributed to a production React Native application with focus on backend
-  functionality and data flows.
-- Built AWS Lambda functions with DynamoDB, validation, and predictable error
-  handling.
+Aug–Oct 2023 | Copenhagen, Denmark
+- Built AWS Lambda functions for a React Native app backed by DynamoDB.
+  Improved request validation and error handling.
 
 Software Developer Intern — Auditdata
-2022 | Copenhagen, Denmark
-- Developed a calibration-data system with IOTA-based tamper-evident storage
-  and a React interface.
-- Designed ingestion and retrieval flows with careful handling of edge cases.
+Jan–Jun 2022 | Copenhagen, Denmark
+- Prototyped tamper-evident calibration records using Python, IOTA and
+  React. Designed the data import and retrieval workflows.
 
 EDUCATION
 
@@ -75,22 +78,40 @@ Completed January 2022
 
 SELECTED PROJECTS
 
-MSc thesis — Reinforcement Learning Agent for Weiss Schwarz
+Reinforcement Learning in Weiss Schwarz
+https://victorwp.com/weiss-schwarz.html
 https://github.com/victorwp288/weiss_schwarz_rl
-- Reproducible training and evaluation pipeline against a custom deterministic
-  environment, with controlled comparisons, replay, debugging, and experiment
-  tooling.
+- Compared policies using 256 paired seeds and reversed seats. The selected
+  agent won 322 of 512 games against B1 NoLeague. MSc thesis graded 12/A.
 
 Weiss Schwarz Simulator
 https://github.com/victorwp288/weiss-schwarz-simulator
-- Open-source batched simulator with a Rust engine, fixed action space,
-  legality masks, stable observation and action contracts, Python bindings,
-  replay support, CI, documentation, and performance baselines.
+- Published weiss-sim on PyPI. The deterministic Rust engine reached 840,219
+  environment steps per second in the May 2026 batched Python benchmark.
+
+Atlas World Packages
+https://github.com/victorwp288/atlas-world-packages
+- Published map packages for Copenhagen and Malmö for the Atlas iPhone app.
+  Each release pins a Git commit so the app can check the manifest, file sizes
+  and hashes before switching maps.
+
+Shōbu
+https://github.com/victorwp288/weiss-human-play
+- Built a browser interface for playing Weiss Schwarz against a trained agent.
+  A separate Python API keeps each game’s state and runs the simulator and
+  model in a container.
+
+Retro Pixel Super Resolution
+https://github.com/victorwp288/sr_retro
+- Built a training pipeline for enlarging pixel art by 2× and 4×. It samples
+  detailed edges more often and measures how closely the enlarged outlines
+  match the originals.
 
 DDS Secure Chat
 https://github.com/victorwp288/DDS_Secure_chat_web
-- End-to-end encrypted chat prototype with authentication, real-time
-  messaging, key and device flows, and documented security assumptions.
+- Built a real-time chat prototype with authentication, key exchange and
+  device registration. Documented security assumptions and areas requiring
+  further verification.
 
 Pokémon Showdown RL Agent
 https://github.com/victorwp288/poke_rl_doubles
@@ -104,7 +125,7 @@ FuelScout Italia
 ADDITIONAL
 
 PADI Divemaster
-Languages: Danish (native), English (fluent)
+Languages: Danish (native), English (full professional proficiency)
 Exchange semester in Eindhoven, Netherlands
 
 This public résumé intentionally omits phone number and street address.
